@@ -141,6 +141,17 @@
   .read-card p{margin:0;color:var(--muted);line-height:1.55;font-size:.95rem;flex:1}
   .read-card .go{font-weight:700;color:var(--accent-2);display:inline-flex;align-items:center;gap:6px;min-height:32px}
   .read-card .go svg{width:16px;height:16px}
+  .read-card.featured{
+    grid-column:1/-1;border:none;color:#f2f6fd;
+    background:linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 82%);
+    box-shadow:var(--shadow);
+  }
+  .read-card.featured .tag{background:rgba(255,255,255,.14);color:var(--accent)}
+  .read-card.featured p{color:#c9d8ee}
+  .read-card.featured .go{
+    align-self:flex-start;background:var(--accent);color:var(--accent-ink);
+    border-radius:999px;padding:8px 20px;min-height:40px;
+  }
 
   .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
   .book-card{
@@ -247,8 +258,17 @@
   <!-- ===== Para leer ===== -->
   <section aria-labelledby="leerTitle">
     <h2 id="leerTitle">Para leer</h2>
-    <p class="section-note">No existe un PDF gratuito y legal del libro completo, así que aquí van las dos opciones gratuitas y legítimas que sí hay: el eBook complementario del propio autor y la vista previa oficial en Google Books.</p>
+    <p class="section-note">Descarga el libro completo en PDF para leerlo en el teléfono o la computadora. También están el eBook complementario gratuito del propio autor y la vista previa oficial en Google Books.</p>
     <div class="read-grid">
+      <a class="read-card featured" href="https://danielchedrawi.github.io/audiolibros/The-Mental-Game-of-Trading.pdf" target="_blank" rel="noopener" download>
+        <span class="tag">Libro completo · PDF</span>
+        <h3>The Mental Game of Trading</h3>
+        <p>El libro completo de Jared Tendler en PDF: 298 páginas, 5.6 MB. Se abre en una pestaña nueva, listo para leer o guardar.</p>
+        <span class="go">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15 7.5 10.5M5 20h14"/></svg>
+          Descargar el libro en PDF
+        </span>
+      </a>
       <a class="read-card" href="https://jaredtendler.com/intuition-ebook/" target="_blank" rel="noopener">
         <span class="tag">eBook gratis del autor</span>
         <h3>Leverage Your Intuition</h3>
